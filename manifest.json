@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "cardDb": {
-    "tag": "cards-20261217-2354",
-    "url": "https://github.com/bruno-berndt-lima/mtg-cards-data/releases/download/cards-20261217-2354/cards.db",
-    "size": 45686784,
-    "sha256": "24f24158999d077a85669c721f6d36e794cf6a5dbaeb3863567e6b844bfa8da8",
-    "schemaVersion": 2,
+    "tag": "cards-20261218-0248",
+    "url": "https://github.com/bruno-berndt-lima/mtg-cards-data/releases/download/cards-20261218-0248/cards.db",
+    "size": 45899776,
+    "sha256": "80407f359ec4c54841715e28d91185c6f2bd0fd1d7a56ae8af0d58809ab33f12",
+    "schemaVersion": 3,
     "scryfallUpdatedAt": "2026-12-17T22:06:18.881+00:00",
     "allCardsUpdatedAt": "2026-12-17T22:19:23.060+00:00",
-    "builtOn": "2026-12-17",
+    "builtOn": "2026-12-18",
     "cards": 34321,
     "printings": 103842,
     "sets": [
