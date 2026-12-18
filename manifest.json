@@ -721,5 +721,14 @@
       "znr"
     ],
     "newSets": []
+  },
+  "prices": {
+    "tag": "prices-20261218-0314",
+    "url": "https://github.com/bruno-berndt-lima/mtg-cards-data/releases/download/prices-20261218-0314/prices.db",
+    "size": 6283264,
+    "sha256": "973b140b5022e88b891bc922efd749383eedf07410da3e620598656fc6277171",
+    "schemaVersion": 1,
+    "scryfallUpdatedAt": "2026-12-17T22:06:18.881+00:00",
+    "previousScryfallUpdatedAt": null
   }
 }
