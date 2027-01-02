@@ -723,12 +723,12 @@
     "newSets": []
   },
   "prices": {
-    "tag": "prices-20270101-2016",
-    "url": "https://github.com/bruno-berndt-lima/mtg-cards-data/releases/download/prices-20270101-2016/prices.db",
+    "tag": "prices-20270102-1839",
+    "url": "https://github.com/bruno-berndt-lima/mtg-cards-data/releases/download/prices-20270102-1839/prices.db",
     "size": 6488064,
-    "sha256": "8d85e82da43214c6f495dcda24be2c0e15b424a55d67bd73ee24d9840cb7d79c",
+    "sha256": "123571aff8d36e83a76d7cc87569b2c853a3a62c25cc4f492747ff9afbd95a67",
     "schemaVersion": 1,
-    "scryfallUpdatedAt": "2027-01-01T10:06:28.065+00:00",
-    "previousScryfallUpdatedAt": "2026-12-31T10:06:31.197+00:00"
+    "scryfallUpdatedAt": "2027-01-02T10:06:33.618+00:00",
+    "previousScryfallUpdatedAt": "2027-01-01T10:06:28.065+00:00"
   }
 }
